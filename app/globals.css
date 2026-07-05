@@ -1,8 +1,41 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bles-bg: #0a0a0a;
+  --bles-surface-1: #111;
+  --bles-surface-2: #141414;
+  --bles-surface-3: #1a1a1a;
+  --bles-text: #ffffff;
+  --bles-text-muted: rgba(255, 255, 255, 0.55);
+  --bles-text-faint: rgba(255, 255, 255, 0.35);
+  --bles-border: rgba(255, 255, 255, 0.08);
+  --bles-accent: #c9a96e;
+  --bles-accent-strong: #e0c48a;
+  --bles-danger: #e74c3c;
+  --bles-on-accent: #0a0a0a;
+  --bles-shadow: rgba(201, 169, 110, 0.25);
+
+  --background: var(--bles-bg);
+  --foreground: var(--bles-text);
+}
+
+:root[data-theme="light"] {
+  --bles-bg: #f6f4ef;
+  --bles-surface-1: #ffffff;
+  --bles-surface-2: #f1ece4;
+  --bles-surface-3: #e8e1d6;
+  --bles-text: #151515;
+  --bles-text-muted: rgba(21, 21, 21, 0.6);
+  --bles-text-faint: rgba(21, 21, 21, 0.4);
+  --bles-border: rgba(0, 0, 0, 0.08);
+  --bles-accent: #9a6b1f;
+  --bles-accent-strong: #b57d26;
+  --bles-danger: #c0392b;
+  --bles-on-accent: #ffffff;
+  --bles-shadow: rgba(154, 107, 31, 0.2);
+
+  --background: var(--bles-bg);
+  --foreground: var(--bles-text);
 }
 
 @theme inline {
@@ -12,10 +45,24 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --bles-bg: #f6f4ef;
+    --bles-surface-1: #ffffff;
+    --bles-surface-2: #f1ece4;
+    --bles-surface-3: #e8e1d6;
+    --bles-text: #151515;
+    --bles-text-muted: rgba(21, 21, 21, 0.6);
+    --bles-text-faint: rgba(21, 21, 21, 0.4);
+    --bles-border: rgba(0, 0, 0, 0.08);
+    --bles-accent: #9a6b1f;
+    --bles-accent-strong: #b57d26;
+    --bles-danger: #c0392b;
+    --bles-on-accent: #ffffff;
+    --bles-shadow: rgba(154, 107, 31, 0.2);
+
+    --background: var(--bles-bg);
+    --foreground: var(--bles-text);
   }
 }
 

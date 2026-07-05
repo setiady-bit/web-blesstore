@@ -1,0 +1,69 @@
+.contactPage {
+  min-height: 100vh;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 130px 20px 64px;
+}
+
+.contactHero {
+  border: 1px solid var(--bles-border);
+  border-radius: 24px;
+  background: linear-gradient(155deg, var(--bles-surface-1), var(--bles-surface-2));
+  padding: 34px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--bles-accent);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.title {
+  margin: 10px 0 12px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--bles-text);
+}
+
+.description {
+  margin: 0;
+  color: var(--bles-text-muted);
+  line-height: 1.7;
+}
+
+.contactGrid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contactCard {
+  border: 1px solid var(--bles-border);
+  border-radius: 16px;
+  padding: 20px;
+  background: var(--bles-surface-1);
+}
+
+.cardTitle {
+  margin: 0 0 8px;
+  color: var(--bles-text);
+  font-size: 1.1rem;
+}
+
+.cardText {
+  margin: 0;
+  color: var(--bles-text-muted);
+}
+
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactHero {
+    padding: 26px;
+  }
+}

@@ -1,0 +1,3 @@
+module.exports=[81502,a=>{"use strict";var b=a.i(87924),c=a.i(38246);function d(){return(0,b.jsx)("div",{className:"min-h-screen bg-slate-50 px-6 py-8",children:(0,b.jsxs)("div",{className:"mx-auto max-w-5xl",children:[(0,b.jsx)(c.default,{href:"/admin",className:"text-xs font-semibold uppercase tracking-widest text-indigo-600",children:"← Kembali ke Dashboard"}),(0,b.jsx)("h1",{className:"mt-4 text-2xl font-semibold text-slate-900",children:"Pengaturan Toko"}),(0,b.jsx)("p",{className:"mt-2 text-sm text-slate-500",children:"Atur profil toko, jam operasional, metode pembayaran, dan ongkir."})]})})}a.s(["default",()=>d])}];
+
+//# sourceMappingURL=app_admin_settings_page_tsx_b6d248a9._.js.map
